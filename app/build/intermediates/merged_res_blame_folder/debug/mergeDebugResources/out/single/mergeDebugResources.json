@@ -1,0 +1,18 @@
+[
+    {
+        "merged": "com.climaapi.app-debug-38:/drawable_ic_weather_placeholder.xml.flat",
+        "source": "com.climaapi.app-main-40:/drawable/ic_weather_placeholder.xml"
+    },
+    {
+        "merged": "com.climaapi.app-debug-38:/font_outfit.xml.flat",
+        "source": "com.climaapi.app-main-40:/font/outfit.xml"
+    },
+    {
+        "merged": "com.climaapi.app-debug-38:/layout_activity_main.xml.flat",
+        "source": "com.climaapi.app-main-40:/layout/activity_main.xml"
+    },
+    {
+        "merged": "com.climaapi.app-debug-38:/drawable_ic_search.xml.flat",
+        "source": "com.climaapi.app-main-40:/drawable/ic_search.xml"
+    }
+]

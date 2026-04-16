@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:ns1="http://schemas.android.com/tools">
+    <color name="acento_primario">#6C63FF</color>
+    <color name="acento_secundario">#FF6584</color>
+    <color name="bg_default">#F0F2F5</color>
+    <color name="bg_lluvia">#E3F2FD</color>
+    <color name="bg_niebla">#F5F5F5</color>
+    <color name="bg_nieve">#E0F7FA</color>
+    <color name="bg_nublado">#ECEFF1</color>
+    <color name="bg_soleado">#FFF9C4</color>
+    <color name="bg_tormenta">#EDE7F6</color>
+    <color name="black">#FF000000</color>
+    <color name="card_busqueda">#FFFFFF</color>
+    <color name="card_default">#6C63FF</color>
+    <color name="card_lluvia">#1565C0</color>
+    <color name="card_niebla">#546E7A</color>
+    <color name="card_nieve">#00838F</color>
+    <color name="card_nublado">#78909C</color>
+    <color name="card_soleado">#F9A825</color>
+    <color name="card_tormenta">#4527A0</color>
+    <color name="chip_background">#EDE7F6</color>
+    <color name="chip_text">#6C63FF</color>
+    <color name="purple_200">#FFBB86FC</color>
+    <color name="purple_500">#FF6200EE</color>
+    <color name="purple_700">#FF3700B3</color>
+    <color name="teal_200">#FF03DAC5</color>
+    <color name="teal_700">#FF018786</color>
+    <color name="texto_principal">#1A1A2E</color>
+    <color name="texto_resultado">#FFFFFF</color>
+    <color name="texto_resultado_secundario">#E0E0E0</color>
+    <color name="texto_secundario">#6B7280</color>
+    <color name="white">#FFFFFFFF</color>
+    <string name="app_name">ClimaAPI</string>
+    <string name="app_subtitulo">Consulta el clima de cualquier ciudad</string>
+    <string name="app_titulo">Clima en Tiempo Real</string>
+    <string name="btn_buscar">Buscar clima</string>
+    <string name="buscar_ciudad">Buscar ciudad</string>
+    <string name="busqueda_exitosa">Datos actualizados correctamente</string>
+    <string name="cargando">Obteniendo datos del clima…</string>
+    <string name="ciudades_populares">🌍 Ciudades populares</string>
+    <string name="detalle_clima">📋 Detalles del clima</string>
+    <string name="error_ciudad_invalida">Ingrese un nombre de ciudad válido (solo letras)</string>
+    <string name="error_ciudad_no_encontrada">Ciudad no encontrada. Verifique el nombre.</string>
+    <string name="error_ciudad_vacia">Por favor ingrese el nombre de una ciudad</string>
+    <string name="error_generico">No se pudo obtener el clima. Intente de nuevo.</string>
+    <string name="error_sin_conexion">Sin conexión a internet. Verifique su red.</string>
+    <string name="hint_ciudad">Ej: Bogotá, Madrid, París…</string>
+    <string name="icono_clima_desc">Ícono de la condición climática</string>
+    <string name="label_ciudad">🏙️ Ciudad</string>
+    <string name="label_condicion">☁️ Condición</string>
+    <string name="label_humedad">Humedad</string>
+    <string name="label_sensacion">Sensación térmica</string>
+    <string name="label_temperatura">🌡️ Temperatura</string>
+    <string name="label_viento">Viento</string>
+    <style name="Theme.ClimaAPI" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/acento_primario</item>
+        <item name="colorPrimaryVariant">@color/acento_secundario</item>
+        <item name="colorOnPrimary">@color/white</item>
+        <item name="colorSecondary">@color/acento_secundario</item>
+        <item name="colorSecondaryVariant">@color/acento_primario</item>
+        <item name="colorOnSecondary">@color/white</item>
+        <item name="android:statusBarColor" ns1:targetApi="l">@color/acento_primario</item>
+        <item name="android:windowBackground">@color/bg_default</item>
+    </style>
+</resources>

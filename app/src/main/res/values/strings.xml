@@ -1,0 +1,32 @@
+<resources>
+    <string name="app_name">ClimaAPI</string>
+
+    <!-- Textos de la interfaz (todos en español) -->
+    <string name="app_titulo">Clima en Tiempo Real</string>
+    <string name="app_subtitulo">Consulta el clima de cualquier ciudad</string>
+    <string name="buscar_ciudad">Buscar ciudad</string>
+    <string name="hint_ciudad">Ej: Bogotá, Madrid, París…</string>
+    <string name="btn_buscar">Buscar clima</string>
+    <string name="ciudades_populares">🌍 Ciudades populares</string>
+    <string name="detalle_clima">📋 Detalles del clima</string>
+
+    <!-- Etiquetas de datos -->
+    <string name="label_ciudad">🏙️ Ciudad</string>
+    <string name="label_temperatura">🌡️ Temperatura</string>
+    <string name="label_condicion">☁️ Condición</string>
+    <string name="label_humedad">Humedad</string>
+    <string name="label_sensacion">Sensación térmica</string>
+    <string name="label_viento">Viento</string>
+    <string name="icono_clima_desc">Ícono de la condición climática</string>
+
+    <!-- Mensajes de error -->
+    <string name="error_generico">No se pudo obtener el clima. Intente de nuevo.</string>
+    <string name="error_ciudad_vacia">Por favor ingrese el nombre de una ciudad</string>
+    <string name="error_ciudad_invalida">Ingrese un nombre de ciudad válido (solo letras)</string>
+    <string name="error_sin_conexion">Sin conexión a internet. Verifique su red.</string>
+    <string name="error_ciudad_no_encontrada">Ciudad no encontrada. Verifique el nombre.</string>
+
+    <!-- Mensajes informativos -->
+    <string name="cargando">Obteniendo datos del clima…</string>
+    <string name="busqueda_exitosa">Datos actualizados correctamente</string>
+</resources>

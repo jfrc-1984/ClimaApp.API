@@ -1,0 +1,22 @@
+[
+    {
+        "merged": "com.climaapi.app-merged_res-38:/layout_activity_main.xml.flat",
+        "source": "com.climaapi.app-main-40:/layout/activity_main.xml"
+    },
+    {
+        "merged": "C:\\Users\\jfrce\\.gradle\\daemon\\8.5\\com.climaapi.app-merged_res-38:\\drawable_ic_search.xml.flat",
+        "source": "C:\\Users\\jfrce\\.gradle\\daemon\\8.5\\com.climaapi.app-main-40:\\drawable\\ic_search.xml"
+    },
+    {
+        "merged": "C:\\Users\\jfrce\\.gradle\\daemon\\8.5\\com.climaapi.app-merged_res-38:\\font_outfit.xml.flat",
+        "source": "C:\\Users\\jfrce\\.gradle\\daemon\\8.5\\com.climaapi.app-main-40:\\font\\outfit.xml"
+    },
+    {
+        "merged": "C:\\Users\\jfrce\\.gradle\\daemon\\8.5\\com.climaapi.app-merged_res-38:\\drawable_ic_weather_placeholder.xml.flat",
+        "source": "C:\\Users\\jfrce\\.gradle\\daemon\\8.5\\com.climaapi.app-main-40:\\drawable\\ic_weather_placeholder.xml"
+    },
+    {
+        "merged": "C:\\Users\\jfrce\\.gradle\\daemon\\8.5\\com.climaapi.app-merged_res-38:\\layout_activity_main.xml.flat",
+        "source": "C:\\Users\\jfrce\\.gradle\\daemon\\8.5\\com.climaapi.app-main-40:\\layout\\activity_main.xml"
+    }
+]

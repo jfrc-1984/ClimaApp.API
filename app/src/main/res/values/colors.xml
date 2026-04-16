@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Colores primarios de la aplicación -->
+    <color name="acento_primario">#6C63FF</color>
+    <color name="acento_secundario">#FF6584</color>
+
+    <!-- Colores de texto -->
+    <color name="texto_principal">#1A1A2E</color>
+    <color name="texto_secundario">#6B7280</color>
+    <color name="texto_resultado">#FFFFFF</color>
+    <color name="texto_resultado_secundario">#E0E0E0</color>
+
+    <!-- Color de la card de búsqueda -->
+    <color name="card_busqueda">#FFFFFF</color>
+
+    <!-- Colores de fondo según condición climática -->
+    <color name="bg_default">#F0F2F5</color>
+    <color name="bg_soleado">#FFF9C4</color>
+    <color name="bg_nublado">#ECEFF1</color>
+    <color name="bg_lluvia">#E3F2FD</color>
+    <color name="bg_tormenta">#EDE7F6</color>
+    <color name="bg_nieve">#E0F7FA</color>
+    <color name="bg_niebla">#F5F5F5</color>
+
+    <!-- Colores de card según condición climática -->
+    <color name="card_soleado">#F9A825</color>
+    <color name="card_nublado">#78909C</color>
+    <color name="card_lluvia">#1565C0</color>
+    <color name="card_tormenta">#4527A0</color>
+    <color name="card_nieve">#00838F</color>
+    <color name="card_niebla">#546E7A</color>
+    <color name="card_default">#6C63FF</color>
+
+    <!-- Colores de chips -->
+    <color name="chip_background">#EDE7F6</color>
+    <color name="chip_text">#6C63FF</color>
+
+    <!-- Status bar -->
+    <color name="purple_200">#FFBB86FC</color>
+    <color name="purple_500">#FF6200EE</color>
+    <color name="purple_700">#FF3700B3</color>
+    <color name="teal_200">#FF03DAC5</color>
+    <color name="teal_700">#FF018786</color>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+</resources>
